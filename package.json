@@ -1,0 +1,17 @@
+{
+  "name": "visitor-kiosk",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Visitor check-in kiosk: tablet registration, QR badges, door scanning and an admin dashboard",
+  "workspaces": ["server", "web"],
+  "scripts": {
+    "build": "npm run build -w server && npm run build -w web",
+    "dev:server": "npm run dev -w server",
+    "dev:web": "npm run dev -w web",
+    "start": "npm start -w server",
+    "test": "npm test -w server",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w web",
+    "lan-address": "node scripts/lan-address.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
